@@ -1,0 +1,92 @@
+{
+    "grocery": [
+        {
+            "name": "tea",
+            "done": true,
+            "priority": "AVERAGE",
+            "created_at": "22-05-2025",
+            "deadline": ""
+        },
+        {
+            "name": "potato",
+            "done": true,
+            "priority": "HIGH",
+            "created_at": "05-22-2025",
+            "deadline": "5-23-2025"
+        },
+        {
+            "name": "ppi",
+            "done": true,
+            "priority": "LOW",
+            "created_at": "05-22-2025",
+            "deadline": "5-20-2025"
+        },
+        {
+            "name": "coffee",
+            "done": true,
+            "priority": "HIGH",
+            "created_at": "05-23-2025",
+            "deadline": "5-23-2025"
+        },
+        {
+            "name": "oopi",
+            "done": true,
+            "priority": "HIGH",
+            "created_at": "05-23-2025",
+            "deadline": ""
+        },
+        {
+            "name": "hlv",
+            "done": false,
+            "priority": "AVERAGE",
+            "created_at": "05-23-2025",
+            "deadline": ""
+        },
+        {
+            "name": "ooot",
+            "done": false,
+            "priority": "LOW",
+            "created_at": "05-23-2025",
+            "deadline": "5-23-2025"
+        }
+    ],
+    "personal": [
+        {
+            "name": "shirt ",
+            "done": false,
+            "priority": "AVERAGE",
+            "created_at": "05-22-2025",
+            "deadline": ""
+        },
+        {
+            "name": "shirt",
+            "done": false,
+            "priority": "AVERAGE",
+            "created_at": "05-22-2025",
+            "deadline": ""
+        }
+    ],
+    "stationary": [
+        {
+            "name": "llp",
+            "done": true,
+            "priority": "LOW",
+            "created_at": "05-22-2025",
+            "deadline": "5-20-2025"
+        },
+        {
+            "name": "po",
+            "done": true,
+            "priority": "LOW",
+            "created_at": "05-22-2025",
+            "deadline": ""
+        },
+        {
+            "name": "pen",
+            "done": false,
+            "priority": "AVERAGE",
+            "created_at": "05-22-2025",
+            "deadline": "5-30-2025"
+        }
+    ]
+}
